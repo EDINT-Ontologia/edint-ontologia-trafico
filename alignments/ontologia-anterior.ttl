@@ -1,0 +1,49 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix edinttraf: <https://edint.es/def/trafico#> .
+@prefix old: <http://vocab.ciudadesabiertas.es/def/transporte/trafico#> .
+@prefix schema: <http://schema.org/> .
+
+# Alineamiento entre la ontología anterior <http://vocab.ciudadesabiertas.es/def/transporte/trafico>
+# y la Ontología EDINT de Tráfico <https://edint.es/def/trafico>.
+# skos:exactMatch = mismo significado; skos:closeMatch = equivalente aproximado.
+# Los términos antiguos sin equivalente no aparecen aquí; están marcados como
+# owl:deprecated en el repositorio de la ontología antigua.
+
+<https://edint.es/def/trafico/alignments/ontologia-anterior>
+    rdfs:label "Alineamiento con la ontología anterior"@es , "Alignment with the previous ontology"@en ;
+    dcterms:source <http://vocab.ciudadesabiertas.es/def/transporte/trafico> , <https://edint.es/def/trafico> ;
+    dcterms:created "2026-11-28"^^xsd:date .
+
+old:DispositivoMedicionTrafico skos:exactMatch edinttraf:TrafficMeasurementDevice .
+old:EquipoTrafico skos:exactMatch edinttraf:TrafficEquipment .
+old:Incidencia skos:exactMatch edinttraf:Incident .
+old:IncidenciaNoPlanificada skos:exactMatch edinttraf:UnplannedIncident .
+old:IncidenciaPlanificada skos:exactMatch edinttraf:PlannedIncident .
+old:ObservacionTrafico skos:exactMatch edinttraf:TrafficObservation .
+old:PropiedadMedicionTrafico skos:exactMatch edinttraf:TrafficProperty .
+old:Tramo skos:exactMatch edinttraf:StreetSection .
+old:finTramo skos:exactMatch edinttraf:endOfSection .
+old:incidenciaEnTramo skos:exactMatch edinttraf:incidentInSection .
+old:inicioTramo skos:exactMatch edinttraf:startOfSection .
+old:monitorea skos:exactMatch edinttraf:monitors .
+old:tipoEquipoTrafico skos:exactMatch edinttraf:trafficEquipmentType .
+old:tipoIncidencia skos:exactMatch edinttraf:incidentType .
+old:incidenciaAdjunto skos:exactMatch edinttraf:incidentAttachment .
+old:enServicio skos:exactMatch edinttraf:inService .
+old:esRecurrente skos:exactMatch edinttraf:isRecurrent .
+old:fechaFinPrevista skos:exactMatch edinttraf:expectedEndDate .
+old:frecuenciaMedicion skos:exactMatch edinttraf:measurementFrequency .
+old:numCarriles skos:exactMatch edinttraf:numLanes .
+old:numSentidos skos:exactMatch edinttraf:numDirections .
+old:recurrencia skos:exactMatch edinttraf:recurrence .
+old:urbano skos:exactMatch edinttraf:urban .
+old:validada skos:exactMatch edinttraf:validated .
+old:carga skos:exactMatch edinttraf:load .
+old:composicion skos:exactMatch edinttraf:composition .
+old:intensidad skos:exactMatch edinttraf:intensity .
+old:nivel skos:exactMatch edinttraf:level .
+old:ocupacion skos:exactMatch edinttraf:occupation .
+old:velocidad skos:exactMatch edinttraf:speed .
