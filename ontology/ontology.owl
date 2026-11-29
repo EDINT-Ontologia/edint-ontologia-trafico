@@ -23,7 +23,6 @@
      xmlns:geocore="https://datos.ign.es/def/geo_core#"
      xmlns:schema1="http://schema.org/"
      xmlns:edintkos="https://edint.es/kos/"
-     xmlns:edinttraf="http://vocab.ciudadesabiertas.es/def/transporte/trafico#"
      xmlns:geosparql="http://www.opengis.net/ont/geosparql#">
     <owl:Ontology rdf:about="https://edint.es/def/trafico">
         <owl:versionIRI rdf:resource="https://edint.es/def/trafico/0.1.1"/>
