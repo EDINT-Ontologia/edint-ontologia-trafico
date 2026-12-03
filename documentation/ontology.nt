@@ -24,6 +24,7 @@ _:genid4 <http://xmlns.com/foaf/0.1/name> "Edna Ruckhaus" .
 _:genid5 <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
 _:genid5 <http://xmlns.com/foaf/0.1/name> "FEMP" .
 _:genid5 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
+<https://edint.es/def/trafico> <http://purl.org/dc/terms/replaces> <http://vocab.ciudadesabiertas.es/def/transporte/trafico> .
 <https://edint.es/def/trafico> <http://purl.org/dc/terms/title> "EDINT Vehicle Traffic Ontology"@en .
 <https://edint.es/def/trafico> <http://purl.org/dc/terms/title> "Ontología EDINT de Tráfico de Vehículos en las Ciudades"@es .
 <https://edint.es/def/trafico> <http://purl.org/vocab/vann/preferredNamespacePrefix> "edinttraf" .
@@ -136,6 +137,9 @@ _:genid13 <http://www.w3.org/2000/01/rdf-schema#label> "QUDT"@en .
 # 
 # http://purl.org/dc/terms/publisher
 <http://purl.org/dc/terms/publisher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/replaces
+<http://purl.org/dc/terms/replaces> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # http://purl.org/dc/terms/source
 <http://purl.org/dc/terms/source> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .

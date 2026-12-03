@@ -30,6 +30,7 @@
         <terms:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
         <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</terms:modified>
         <terms:publisher rdf:nodeID="genid5"/>
+        <terms:replaces rdf:resource="http://vocab.ciudadesabiertas.es/def/transporte/trafico"/>
         <terms:title xml:lang="en">EDINT Vehicle Traffic Ontology</terms:title>
         <terms:title xml:lang="es">Ontología EDINT de Tráfico de Vehículos en las Ciudades</terms:title>
         <vann:preferredNamespacePrefix>edinttraf</vann:preferredNamespacePrefix>
@@ -257,6 +258,13 @@
 
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/publisher"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/replaces -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/replaces"/>
     
 
 

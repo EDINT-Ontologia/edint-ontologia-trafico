@@ -774,6 +774,9 @@
   "@id" : "http://purl.org/dc/terms/publisher",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
+  "@id" : "http://purl.org/dc/terms/replaces",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
   "@id" : "http://purl.org/dc/terms/source",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
@@ -1822,6 +1825,9 @@
   } ],
   "http://purl.org/dc/terms/publisher" : [ {
     "@id" : "_:genid5"
+  } ],
+  "http://purl.org/dc/terms/replaces" : [ {
+    "@id" : "http://vocab.ciudadesabiertas.es/def/transporte/trafico"
   } ],
   "http://purl.org/dc/terms/title" : [ {
     "@language" : "en",
