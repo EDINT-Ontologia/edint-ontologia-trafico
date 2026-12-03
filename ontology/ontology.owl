@@ -21,7 +21,6 @@
      xmlns:widoco="https://w3id.org/widoco/vocab#"
      xmlns:dcterms="http://purl.org/dc/terms/"
      xmlns:geocore="https://datos.ign.es/def/geo_core#"
-     xmlns:schema1="http://schema.org/"
      xmlns:edintkos="https://edint.es/kos/"
      xmlns:geosparql="http://www.opengis.net/ont/geosparql#">
     <owl:Ontology rdf:about="https://edint.es/def/trafico">
@@ -311,15 +310,15 @@
     
 
 
-    <!-- http://schema.org/domainIncludes -->
+    <!-- https://schema.org/domainIncludes -->
 
-    <owl:AnnotationProperty rdf:about="http://schema.org/domainIncludes"/>
+    <owl:AnnotationProperty rdf:about="https://schema.org/domainIncludes"/>
     
 
 
-    <!-- http://schema.org/rangeIncludes -->
+    <!-- https://schema.org/rangeIncludes -->
 
-    <owl:AnnotationProperty rdf:about="http://schema.org/rangeIncludes"/>
+    <owl:AnnotationProperty rdf:about="https://schema.org/rangeIncludes"/>
     
 
 
@@ -371,21 +370,9 @@
     
 
 
-    <!-- https://schema.org/domainIncludes -->
-
-    <owl:AnnotationProperty rdf:about="https://schema.org/domainIncludes"/>
-    
-
-
     <!-- https://schema.org/funding -->
 
     <owl:AnnotationProperty rdf:about="https://schema.org/funding"/>
-    
-
-
-    <!-- https://schema.org/rangeIncludes -->
-
-    <owl:AnnotationProperty rdf:about="https://schema.org/rangeIncludes"/>
     
 
 
@@ -935,9 +922,9 @@
     
 
 
-    <!-- http://schema.org/datePosted -->
+    <!-- https://schema.org/datePosted -->
 
-    <owl:DatatypeProperty rdf:about="http://schema.org/datePosted">
+    <owl:DatatypeProperty rdf:about="https://schema.org/datePosted">
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
         <rdfs:comment xml:lang="es">La fecha y hora de publicación de una incidencia (en formato fecha ISO 8601)</rdfs:comment>
         <rdfs:comment xml:lang="en">The end date and time of the incident (in ISO 8601 date format).</rdfs:comment>
@@ -948,9 +935,9 @@
     
 
 
-    <!-- http://schema.org/endDate -->
+    <!-- https://schema.org/endDate -->
 
-    <owl:DatatypeProperty rdf:about="http://schema.org/endDate">
+    <owl:DatatypeProperty rdf:about="https://schema.org/endDate">
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
         <rdfs:comment xml:lang="es">La fecha y hora de finalización de
 	una incidencia (en formato fecha ISO 8601)</rdfs:comment>
@@ -962,9 +949,9 @@
     
 
 
-    <!-- http://schema.org/startDate -->
+    <!-- https://schema.org/startDate -->
 
-    <owl:DatatypeProperty rdf:about="http://schema.org/startDate">
+    <owl:DatatypeProperty rdf:about="https://schema.org/startDate">
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
         <rdfs:comment xml:lang="es">La fecha y hora de inicio de una incidencia (en formato fecha ISO 8601).</rdfs:comment>
         <rdfs:comment xml:lang="en">The start date and time of an incident (in ISO 8601 date format).</rdfs:comment>
@@ -1239,9 +1226,9 @@
     
 
 
-    <!-- http://schema.org/Organization -->
+    <!-- https://schema.org/Organization -->
 
-    <owl:Class rdf:about="http://schema.org/Organization">
+    <owl:Class rdf:about="https://schema.org/Organization">
         <rdfs:comment xml:lang="es">Representa un conjunto de personas organizadas en una comunidad u otra estructura social, comercial o política.</rdfs:comment>
         <rdfs:comment xml:lang="en">Represents a collection of people organized together into a community or other social, commercial or political structure.</rdfs:comment>
         <rdfs:label xml:lang="es">Organización</rdfs:label>

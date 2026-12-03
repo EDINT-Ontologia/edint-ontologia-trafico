@@ -4,7 +4,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix edinttraf: <https://edint.es/def/trafico#> .
 @prefix old: <http://vocab.ciudadesabiertas.es/def/transporte/trafico#> .
-@prefix schema: <http://schema.org/> .
+@prefix schema: <https://schema.org/> .
 
 # Alineamiento entre la ontología anterior <http://vocab.ciudadesabiertas.es/def/transporte/trafico>
 # y la Ontología EDINT de Tráfico <https://edint.es/def/trafico>.

@@ -2,7 +2,7 @@
 # TRA03: ¿Qué incidencias están activas en un intervalo temporal?
 
 PREFIX edinttraf: <https://edint.es/def/trafico#>
-PREFIX schema: <http://schema.org/>
+PREFIX schema: <https://schema.org/>
 
 SELECT ?incidence ?start ?end
 WHERE {

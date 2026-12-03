@@ -13,8 +13,7 @@
      xmlns:vann="http://purl.org/vocab/vann/"
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:vocab="https://w3id.org/widoco/vocab#"
-     xmlns:schema="https://schema.org/"
-     xmlns:schema1="http://schema.org/">
+     xmlns:schema="https://schema.org/">
     <owl:Ontology rdf:about="https://edint.es/def/trafico">
         <owl:versionIRI rdf:resource="https://edint.es/def/trafico/0.1.1"/>
         <terms:abstract xml:lang="es">El propósito de esta ontología de Tráfico es representar los datos de medición del tráfico de vehículos de una ciudad así como las incidencias planificadas y no planificadas que pueden ocurrir. Incluye también las observaciones de control de velocidad y acceso de vehículo específicos.</terms:abstract>
@@ -300,20 +299,6 @@
 
 
     <owl:AnnotationProperty rdf:about="http://qudt.org/schema/qudt/informativeReference"/>
-    
-
-
-    <!-- http://schema.org/domainIncludes -->
-
-
-    <owl:AnnotationProperty rdf:about="http://schema.org/domainIncludes"/>
-    
-
-
-    <!-- http://schema.org/rangeIncludes -->
-
-
-    <owl:AnnotationProperty rdf:about="http://schema.org/rangeIncludes"/>
     
 
 
@@ -990,49 +975,6 @@
     
 
 
-    <!-- http://schema.org/datePosted -->
-
-
-    <owl:DatatypeProperty rdf:about="http://schema.org/datePosted">
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
-        <rdfs:comment xml:lang="es">La fecha y hora de publicación de una incidencia (en formato fecha ISO 8601)</rdfs:comment>
-        <rdfs:comment xml:lang="en">The end date and time of the incident (in ISO 8601 date format).</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="https://schema.org/"/>
-        <rdfs:label xml:lang="es">fecha de publicación de incidencia</rdfs:label>
-        <rdfs:label xml:lang="en">posted incident date</rdfs:label>
-    </owl:DatatypeProperty>
-    
-
-
-    <!-- http://schema.org/endDate -->
-
-
-    <owl:DatatypeProperty rdf:about="http://schema.org/endDate">
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
-        <rdfs:comment xml:lang="es">La fecha y hora de finalización de
-	una incidencia (en formato fecha ISO 8601)</rdfs:comment>
-        <rdfs:comment xml:lang="en">The end date and time of an incident (in ISO 8601 date format).</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="https://schema.org/"/>
-        <rdfs:label xml:lang="en">end date</rdfs:label>
-        <rdfs:label xml:lang="es">fecha de fin</rdfs:label>
-    </owl:DatatypeProperty>
-    
-
-
-    <!-- http://schema.org/startDate -->
-
-
-    <owl:DatatypeProperty rdf:about="http://schema.org/startDate">
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
-        <rdfs:comment xml:lang="es">La fecha y hora de inicio de una incidencia (en formato fecha ISO 8601).</rdfs:comment>
-        <rdfs:comment xml:lang="en">The start date and time of an incident (in ISO 8601 date format).</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="https://schema.org/"/>
-        <rdfs:label xml:lang="en">(expected) start date</rdfs:label>
-        <rdfs:label xml:lang="es">fecha de inicio (prevista)</rdfs:label>
-    </owl:DatatypeProperty>
-    
-
-
     <!-- http://www.w3.org/2003/01/geo/wgs84_pos#lat -->
 
 
@@ -1263,6 +1205,49 @@
     
 
 
+    <!-- https://schema.org/datePosted -->
+
+
+    <owl:DatatypeProperty rdf:about="https://schema.org/datePosted">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment xml:lang="es">La fecha y hora de publicación de una incidencia (en formato fecha ISO 8601)</rdfs:comment>
+        <rdfs:comment xml:lang="en">The end date and time of the incident (in ISO 8601 date format).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/"/>
+        <rdfs:label xml:lang="es">fecha de publicación de incidencia</rdfs:label>
+        <rdfs:label xml:lang="en">posted incident date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://schema.org/endDate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://schema.org/endDate">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment xml:lang="es">La fecha y hora de finalización de
+	una incidencia (en formato fecha ISO 8601)</rdfs:comment>
+        <rdfs:comment xml:lang="en">The end date and time of an incident (in ISO 8601 date format).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/"/>
+        <rdfs:label xml:lang="en">end date</rdfs:label>
+        <rdfs:label xml:lang="es">fecha de fin</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://schema.org/startDate -->
+
+
+    <owl:DatatypeProperty rdf:about="https://schema.org/startDate">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:comment xml:lang="es">La fecha y hora de inicio de una incidencia (en formato fecha ISO 8601).</rdfs:comment>
+        <rdfs:comment xml:lang="en">The start date and time of an incident (in ISO 8601 date format).</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/"/>
+        <rdfs:label xml:lang="en">(expected) start date</rdfs:label>
+        <rdfs:label xml:lang="es">fecha de inicio (prevista)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
     <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
@@ -1320,18 +1305,6 @@
 
     <owl:Class rdf:about="http://qudt.org/schema/qudt/Unit">
         <rdfs:subClassOf rdf:resource="http://qudt.org/schema/qudt/Concept"/>
-    </owl:Class>
-    
-
-
-    <!-- http://schema.org/Organization -->
-
-
-    <owl:Class rdf:about="http://schema.org/Organization">
-        <rdfs:comment xml:lang="es">Representa un conjunto de personas organizadas en una comunidad u otra estructura social, comercial o política.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Represents a collection of people organized together into a community or other social, commercial or political structure.</rdfs:comment>
-        <rdfs:label xml:lang="es">Organización</rdfs:label>
-        <rdfs:label xml:lang="en">Organization</rdfs:label>
     </owl:Class>
     
 
@@ -1710,6 +1683,18 @@
 
 
     <owl:Class rdf:about="https://saref.etsi.org/saref4auto/Vehicle/Vehicle"/>
+    
+
+
+    <!-- https://schema.org/Organization -->
+
+
+    <owl:Class rdf:about="https://schema.org/Organization">
+        <rdfs:comment xml:lang="es">Representa un conjunto de personas organizadas en una comunidad u otra estructura social, comercial o política.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Represents a collection of people organized together into a community or other social, commercial or political structure.</rdfs:comment>
+        <rdfs:label xml:lang="es">Organización</rdfs:label>
+        <rdfs:label xml:lang="en">Organization</rdfs:label>
+    </owl:Class>
     
 
 
