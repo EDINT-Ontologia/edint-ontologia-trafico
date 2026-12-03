@@ -15,19 +15,19 @@
      xmlns:vocab="https://w3id.org/widoco/vocab#"
      xmlns:schema="https://schema.org/">
     <owl:Ontology rdf:about="https://edint.es/def/trafico">
-        <owl:versionIRI rdf:resource="https://edint.es/def/trafico/0.1.1"/>
+        <owl:versionIRI rdf:resource="https://edint.es/def/trafico/0.1.2"/>
         <terms:abstract xml:lang="es">El propósito de esta ontología de Tráfico es representar los datos de medición del tráfico de vehículos de una ciudad así como las incidencias planificadas y no planificadas que pueden ocurrir. Incluye también las observaciones de control de velocidad y acceso de vehículo específicos.</terms:abstract>
         <terms:abstract xml:lang="en">The purpose of the traffic ontology is to represent vehicle traffic measurement data for a city, as well as planned and unplanned incidents that may occur. It also includes observations of specific vehicle speed and access controls.</terms:abstract>
-        <terms:bibliographicCitation xml:lang="en">EDINT Vehicle Traffic Ontology. EDINT. Revision: v0.1.1.</terms:bibliographicCitation>
-        <terms:bibliographicCitation xml:lang="es">Ontología EDINT de Tráfico de Vehículos en las Ciudades. EDINT. Revisión: v0.1.1.</terms:bibliographicCitation>
+        <terms:bibliographicCitation xml:lang="en">EDINT Vehicle Traffic Ontology. EDINT. Revision: v0.1.2.</terms:bibliographicCitation>
+        <terms:bibliographicCitation xml:lang="es">Ontología EDINT de Tráfico de Vehículos en las Ciudades. EDINT. Revisión: v0.1.2.</terms:bibliographicCitation>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-05-11</terms:created>
         <terms:creator rdf:nodeID="genid1"/>
         <terms:creator rdf:nodeID="genid2"/>
         <terms:creator rdf:nodeID="genid3"/>
         <terms:creator rdf:nodeID="genid4"/>
-        <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</terms:issued>
+        <terms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</terms:issued>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</terms:modified>
         <terms:publisher rdf:nodeID="genid5"/>
         <terms:replaces rdf:resource="http://vocab.ciudadesabiertas.es/def/transporte/trafico"/>
         <terms:title xml:lang="en">EDINT Vehicle Traffic Ontology</terms:title>
@@ -38,8 +38,8 @@
         <rdfs:comment xml:lang="en">The Traffic ontology represents the vehicle traffic measurement data for a city, as well as planned and unplanned incidents that may occur. It also includes observations of specific vehicle speed and access controls.</rdfs:comment>
         <rdfs:label xml:lang="es">Tráfico de Vehículos</rdfs:label>
         <rdfs:label xml:lang="en">Vehicle Traffic</rdfs:label>
-        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-trafico/releases/tag/v0.1.0"/>
-        <owl:versionInfo>0.1.1</owl:versionInfo>
+        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-trafico/releases/tag/v0.1.1"/>
+        <owl:versionInfo>0.1.2</owl:versionInfo>
         <schema:codeRepository rdf:resource="https://github.com/EDINT-Ontologia/edint-ontologia-trafico"/>
         <schema:creativeWorkStatus xml:lang="en">Ontology Specification</schema:creativeWorkStatus>
         <schema:funding>Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)</schema:funding>
